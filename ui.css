@@ -1,0 +1,131 @@
+/* Background halaman */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+    background-color: #262424;
+    color: #1f2937;
+}
+
+/* Judul */
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+/* Link tambah */
+a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Container tabel */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin-top: 15px;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    backdrop-filter: blur(5px);
+}
+
+/* Header tabel gradasi ungu */
+th {
+    background-color: #00aeff;;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Isi tabel */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+/* Zebra row */
+tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+/* Hover */
+tr:hover {
+    background: #eef2ff;
+}
+
+/* Tombol aksi */
+td a {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-right: 6px;
+    color: white;
+    transition: 0.2s ease;
+}
+
+/* Ubah */
+td a:first-child {
+    background: #10b981;
+}
+
+#ubah {
+    display: flex;
+    align-items: center;
+    background-color: #00aeff;
+    padding: 8px;
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* Hapus */
+td a:last-child {
+    background: #ff0000;
+}
+
+/* Hover tombol */
+td a:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Link tambah data */
+a[href*="tambah"] {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background-color: #00aeff;
+    color: white;
+    border-radius: 8px;
+}
+
+a[href*="tambah"]:hover {
+    opacity: 0.9;
+}
+
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form{
+    background: rgb(255, 255, 255);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+#submit{
+    display: flex;
+    align-items: center;
+    background-color: #00aeff;
+    padding: 8px;
+    width: 100%;
+    border-radius: 20px;
+    
+}
